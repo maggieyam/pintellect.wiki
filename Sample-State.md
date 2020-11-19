@@ -1,38 +1,49 @@
 ```{
  entities: {
-    pin: {
+    pins: {
       1: {
         id: 1,
         link: "www.spaceX.com",
+        image: "http://sialeic.com",
         authorId: 11,
-        boardId:5
+        boardId:5,
+        saved: false,
+        
       },
       2: {
         id: 2,
         link: "www.moma.com",
+        image: "http://sia1y2ic.com",
         authorId: 25,
-        boardId:15
+        boardId:15,
+        saved: false,
+
+
       },
       3: {
         id: 3,
         link: "www.archute.com",
+        image: "http://12ywaleic.com",
         authorId: 11,
-        boardId:5
+        boardId:5,
+        saved: true,
       }
     },
-    followers: {
+
+    boards: {
       1: {
-        id: 1,
-        authorId: 23,
-      },
-      2: {
-        id: 2,
-        authorId: 12,
-      },
+         id: 1
+         pinIds: [2, 3, 4]
+      }
+    }
 
     users: {
       11: {
         id: 11,
+        createdBoardIds: [1,23,14],
+        createdPinIds: [2, 3, 4],
+        followerIds: [22, 33, 44],
+        followedUserIds: [22,34,12]
         email: "einstein@spaceX.com",      
       },
       25: {
@@ -47,7 +58,7 @@
   },
   errors: {
     login: ["Incorrect email/password combination"],
-    chirpForm: ["original link cannot be blank"],
+    processForm: ["original link cannot be blank"],
   },
   session: { currentUserId: 25 }
 }
