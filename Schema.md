@@ -47,7 +47,7 @@
 `board_pins_id` | integer | not null, indexed, foreign key|
 `title` | string | not null, indexed |
 `status` | boolean | default to false |
-`date` | datetime` | 
+`date` | `date` | 
 `created_at` | datetime | not null |
 `updated_at` | datetime | not null |
 
