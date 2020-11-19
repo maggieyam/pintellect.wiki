@@ -24,19 +24,15 @@
 | ---------- | ---------- | ----------- |
 | `id` | integer | not null, primary key |
 | `author_id` | integer | not null, indexed|
-| `board_pins_id` | integer | not null, indexed, foreign key|
 | `title` | string | indexed |
 | `description` | string |
 | `comments` | string |
 | `link` | string |
-| `image` | | not null |
-| `save` | boolean | default to null |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
 * index on title, 
 * index on author_id
-* index on board_pins_id
 
 ### `boards`
 ***
@@ -44,16 +40,14 @@
 | ---------- | ---------- | ----------- |
 `id` | integer | not null, primary key |
 `author_id` | integer | not null, indexed, foreign key|
-`board_pins_id` | integer | not null, indexed, foreign key|
 `title` | string | not null, indexed |
-`status` | boolean | default to false |
+`private` | boolean | default to false |
 `date` | `date` | 
 `created_at` | datetime | not null |
 `updated_at` | datetime | not null |
 
 * index on title, 
 * index on author_id
-* index on board_pins_id
 
 ### `board_pins`
 ***
