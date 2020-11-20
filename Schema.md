@@ -42,7 +42,8 @@
 `author_id` | integer | not null, indexed, foreign key|
 `title` | string | not null, indexed |
 `private` | boolean | default to false |
-`date` | `date` | 
+`start_date` | date
+`end_date` | `date` | 
 `created_at` | datetime | not null |
 `updated_at` | datetime | not null |
 
