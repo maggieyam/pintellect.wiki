@@ -33,12 +33,12 @@
     boards: {
       1: {
          id: 1
-         pinIds: [2, 3, 4]
+         authorIds: [2, 3, 4]
          title: "Space"
          description: "The is a board for black hole ideas"
          private: false
-         start_date: null
-         end_date: null
+         startDate: null
+         endDate: null
       }
     }
 
